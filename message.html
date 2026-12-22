@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="分享一段与家乡、节令或传统美食有关的记忆。">
+  <meta name="theme-color" content="#f5f1e8">
+  <title>雅集留言｜烟火承华夏</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳转到主要内容</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="烟火承华夏，返回首页">
+        <span class="brand__name">烟火承华夏</span>
+        <span class="brand__subtitle">中华传统美食文化</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="展开导航菜单"
+        hidden
+      >
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="主导航">
+        <a class="site-nav__link" href="index.html">首页</a>
+        <a class="site-nav__link" href="culture.html">美食溯源</a>
+        <a class="site-nav__link" href="food.html">风味图鉴</a>
+        <a class="site-nav__link" href="seasons.html">节气食历</a>
+        <a class="site-nav__link" href="regions.html">地域寻味</a>
+        <a class="site-nav__link" href="craft.html">匠心手作</a>
+        <a class="site-nav__link" href="ingredients.html">食材风物</a>
+        <a class="site-nav__link" href="etiquette.html">席间礼意</a>
+        <a class="site-nav__link" href="memory.html">烟火记事</a>
+        <a class="site-nav__link" href="message.html" aria-current="page">雅集留言</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <header class="page-intro section-shell" aria-labelledby="page-title">
+      <p class="eyebrow">雅集留言 · 分享一段味觉记忆</p>
+      <h1 class="page-intro__title" id="page-title">一味乡愁，值得被记下</h1>
+      <p class="page-intro__text">
+        也许是一道节日菜，也许是家中常做的一碗饭。
+        欢迎写下你与传统饮食有关的记忆、发现或建议。
+      </p>
+    </header>
+
+    <section class="content-section section-shell" aria-labelledby="form-title">
+      <div class="message-form__intro">
+        <p class="eyebrow">留下一席话</p>
+        <h2 class="content-section__title" id="form-title">写给这场寻味雅集</h2>
+        <p class="reading-copy">
+          带 <span aria-hidden="true">＊</span> 的项目为必填。请勿填写身份证号、住址等敏感个人信息。
+          当前为纯静态页面，留言仅在本地校验，不会上传或保存。
+        </p>
+      </div>
+
+      <form class="message-form" id="message-form">
+        <div class="form-grid">
+          <div class="form-field">
+            <label class="form-label" for="visitor-name">怎么称呼你 <span aria-hidden="true">＊</span></label>
+            <input
+              class="form-control"
+              id="visitor-name"
+              name="visitorName"
+              type="text"
+              autocomplete="name"
+              minlength="2"
+              maxlength="20"
+              placeholder="请输入 2—20 个字符"
+              required
+            >
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="visitor-email">联系邮箱（选填）</label>
+            <input
+              class="form-control"
+              id="visitor-email"
+              name="visitorEmail"
+              type="email"
+              autocomplete="email"
+              maxlength="80"
+              placeholder="如需填写，请使用有效邮箱格式"
+            >
+          </div>
+
+          <fieldset class="form-field form-field--full">
+            <legend class="form-legend">你最想了解哪方面？ <span aria-hidden="true">＊</span></legend>
+            <div class="choice-list">
+              <label>
+                <input type="radio" name="topic" value="seasonal" required>
+                节气食俗
+              </label>
+              <label>
+                <input type="radio" name="topic" value="regional">
+                地方风味
+              </label>
+              <label>
+                <input type="radio" name="topic" value="craft">
+                传统技艺
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-field form-field--full">
+            <legend class="form-legend">你感兴趣的内容（可多选）</legend>
+            <div class="choice-list">
+              <label>
+                <input type="checkbox" name="interests" value="recipes">
+                家常做法
+              </label>
+              <label>
+                <input type="checkbox" name="interests" value="festivals">
+                节日记忆
+              </label>
+              <label>
+                <input type="checkbox" name="interests" value="heritage">
+                非遗传承
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form-field form-field--full">
+            <label class="form-label" for="message-type">留言主题 <span aria-hidden="true">＊</span></label>
+            <select class="form-control" id="message-type" name="messageType" required>
+              <option value="" selected disabled>请选择留言主题</option>
+              <option value="memory">分享家乡味</option>
+              <option value="feedback">网站内容建议</option>
+              <option value="question">饮食文化问题</option>
+              <option value="other">其他</option>
+            </select>
+          </div>
+
+          <div class="form-field form-field--full">
+            <label class="form-label" for="message-content">写下你的故事或想法 <span aria-hidden="true">＊</span></label>
+            <textarea
+              class="form-control"
+              id="message-content"
+              name="messageContent"
+              minlength="10"
+              maxlength="500"
+              placeholder="例如：这道食物与你的家乡、家人或某个节日有什么联系？"
+              aria-describedby="message-hint"
+              required
+            ></textarea>
+            <p class="form-hint" id="message-hint">请填写 10—500 个字符；提交后页面不会发送或保存内容。</p>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="form-button" type="submit">提交留言</button>
+          <button class="form-button form-button--secondary" type="reset">重置表单</button>
+        </div>
+        <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="content-section section-shell section-shell--narrow" aria-labelledby="afterword-title">
+      <p class="eyebrow">以味为信</p>
+      <h2 class="content-section__title" id="afterword-title">每份记忆，都让传统更亲近</h2>
+      <div class="reading-copy">
+        <p>
+          一道食物的故事，也许从一户人家开始，却能让更多人理解一方生活。
+          继续从<a href="culture.html">饮食文化</a>与<a href="food.html#food-gallery">风味图鉴</a>出发，发现熟悉滋味背后的来处。
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__about">
+        <a class="brand brand--footer" href="index.html">
+          <span class="brand__name">烟火承华夏</span>
+          <span class="brand__subtitle">一食一俗，一味一承</span>
+        </a>
+        <p>以食为媒，记录传统饮食中的时令、风土与人情。</p>
+      </div>
+
+      <div class="site-footer__details">
+        <p>制作人员：JiangJingXian</p>
+        <p>班级 / 学号：计算机科学与技术17班 243817311711</p>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="页脚导航">
+        <a href="index.html">首页</a>
+        <a href="culture.html">美食溯源</a>
+        <a href="food.html">风味图鉴</a>
+        <a href="seasons.html">节气食历</a>
+        <a href="regions.html">地域寻味</a>
+        <a href="craft.html">匠心手作</a>
+        <a href="ingredients.html">食材风物</a>
+        <a href="etiquette.html">席间礼意</a>
+        <a href="memory.html">烟火记事</a>
+        <a href="message.html" aria-current="page">雅集留言</a>
+      </nav>
+    </div>
+    <div class="site-footer__bottom">
+      <p>© <span data-current-year>2026</span> 烟火承华夏 · 课程作品</p>
+      <button class="back-to-top" type="button" aria-label="返回页面顶部">返回顶部 ↑</button>
+    </div>
+  </footer>
+</body>
+</html>
