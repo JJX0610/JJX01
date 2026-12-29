@@ -17,7 +17,7 @@
 - `etiquette.html`：围绕分享、尊重与惜食，介绍餐桌礼仪中的待人之道。
 - `memory.html`：通过家庭餐桌、团聚节日与乡愁记忆组织烟火故事。
 
-所有页面共用 `css/style.css` 与 `js/main.js`。脚本提供当前年份、移动导航、返回顶部、滚动渐入和表单本地校验。项目不使用框架、构建工具或后端。
+所有页面共用 `css/style.css` 与 `./main.js`。脚本提供当前年份、移动导航、返回顶部、滚动渐入和表单本地校验。项目不使用框架、构建工具或后端。
 
 ## 文件与技术点
 
@@ -35,7 +35,7 @@ memory.html
 ai.txt
 README.md
 css/style.css
-js/main.js
+./main.js
 images/
 audio/
 video/
